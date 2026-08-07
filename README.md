@@ -17,6 +17,14 @@ My work focuses on building trustworthy medical AI systems that represent clinic
 - **Digital Phenotyping**: multimodal and longitudinal modeling of behavioral health data
 - **Emerging Interest**: physiological signal AI, including rPPG, HRV, and perioperative vital-sign modeling
 
+## Selected Publications & Research Outputs
+
+| Output | Type | Link |
+|---|---|---|
+| **TempGraph: Evaluating and Diagnosing Temporal Direction Fidelity in Radiology Report Generation** | Paper | [OpenReview](https://openreview.net/forum?id=uHN3m94Icj#discussion) |
+| **K-MIMIC: a nationwide Korean multi-institutional Multimodal intensive care dataset** | Dataset paper | [PubMed](https://pubmed.ncbi.nlm.nih.gov/41630544/) |
+| **mvl-rrg-1.0: Temporal & Multi-CXR Chest X-ray Report Generation Model** | Model | [Hugging Face](https://huggingface.co/snuh/mvl-rrg-1.0) |
+
 ## Selected Research
 
 | Project | Description |
