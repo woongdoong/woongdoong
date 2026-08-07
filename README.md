@@ -23,6 +23,7 @@ My work focuses on building trustworthy medical AI systems that represent clinic
 |---|---|
 | [TempGraph](https://github.com/woongdoong/codex-workspace/tree/main/projects/tempgraph) | A direction-aware evaluation framework for determining whether generated radiology reports faithfully represent longitudinal clinical changes. |
 | [Consistency of Evaluation (CoE)](https://github.com/woongdoong/codex-workspace/tree/main/projects/coe) | Evaluation of longitudinal fidelity and clinical consistency in AI-generated follow-up chest radiograph reports. |
+| [mvl-rrg-1.0](https://huggingface.co/snuh/mvl-rrg-1.0) | Contributed to SNUH HARI/MVL's temporal and multi-CXR radiology report generation model, designed for multi-view and longitudinal imaging inputs. |
 | [KMIMIC Dataset and Mortality Trajectories](https://github.com/woongdoong/codex-workspace/tree/main/projects/kmimic-death-trajectory) | Contributed to KMIMIC clinical data collection, curation, and research-ready organization; studies clinical trajectories before death, actionable deterioration windows, and cross-dataset transportability. |
 | Intracranial Aneurysm Research | Clinical and imaging-data research for improved characterization, analysis, and decision support in intracranial aneurysm care. |
 | [Actionable Anesthesia Decision Support](https://github.com/woongdoong/codex-workspace/tree/main/projects/anesthesia-depth-clinical-action) | Investigates propofol adjustment decisions using vital signs, medication context, and anesthetic-depth references. |
