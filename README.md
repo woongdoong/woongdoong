@@ -1,4 +1,4 @@
-# Woong Kyung Kim
+# Wookyung Kim
 
 **Integrated M.S.-Ph.D. Student in Medical Informatics**  
 Seoul National University College of Medicine
