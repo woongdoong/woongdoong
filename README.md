@@ -1,6 +1,6 @@
 # Wookyung Kim
 
-**Integrated M.S.-Ph.D. Student in Medical Informatics**  
+**Ph.D. Student in Medical Informatics**  
 Seoul National University College of Medicine
 
 I conduct medical informatics research across the full clinical AI lifecycle, from clinical dataset development and longitudinal analysis to model evaluation and actionable decision support.
