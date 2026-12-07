@@ -3,6 +3,8 @@
 **Ph.D. Student in Medical Informatics**  
 Seoul National University College of Medicine
 
+[ORCID](https://orcid.org/0009-0000-4680-7537) · [Google Scholar](https://scholar.google.com/citations?user=nuQ8KKQAAAAJ)
+
 I conduct medical informatics research across the full clinical AI lifecycle, from clinical dataset development and longitudinal analysis to model evaluation and actionable decision support.
 
 My work focuses on building trustworthy medical AI systems that represent clinically meaningful change, generalize across settings, and support interpretable decisions rather than prediction alone.
@@ -21,8 +23,10 @@ My work focuses on building trustworthy medical AI systems that represent clinic
 
 | Output | Type | Link |
 |---|---|---|
+| **Consistency of evaluation: a measure of explicit temporal-direction fidelity in AI-generated follow-up chest radiograph reports** | Journal paper · *Scientific Reports* (2026) | [DOI](https://doi.org/10.1038/s41598-026-79744-z) |
+| **A Cardiorespiratory Foundation Model Pretrained on Ten Physiological Signals for Perioperative and Critical Care (CARMEN)** | Preprint · arXiv (2026) | [arXiv](https://arxiv.org/abs/2611.15004) |
 | **TempGraph: Evaluating and Diagnosing Temporal Direction Fidelity in Radiology Report Generation** | Paper | [OpenReview](https://openreview.net/forum?id=uHN3m94Icj#discussion) |
-| **K-MIMIC: a nationwide Korean multi-institutional Multimodal intensive care dataset** | Dataset paper | [PubMed](https://pubmed.ncbi.nlm.nih.gov/41630544/) |
+| **K-MIMIC: a nationwide Korean multi-institutional Multimodal intensive care dataset** | Dataset paper · *Korean Journal of Anesthesiology* (2026) | [DOI](https://doi.org/10.4097/kja.25752) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/41630544/) |
 | **mvl-rrg-1.0: Temporal & Multi-CXR Chest X-ray Report Generation Model** | Model | [Hugging Face](https://huggingface.co/snuh/mvl-rrg-1.0) |
 
 ## Selected Research
